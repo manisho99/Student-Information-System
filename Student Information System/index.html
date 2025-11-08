@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Student Information System</h1>
+    <div class="header-controls">
+      <input type="text" id="searchBox" placeholder="🔍 Search by name or registration no...">
+      <button id="themeToggle">🌙 Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Form -->
+    <section class="form-section">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Registration No.</label>
+          <input type="text" id="regNo" required>
+        </div>
+
+        <div class="form-group">
+          <label>Date of Birth</label>
+          <input type="date" id="dob" required>
+        </div>
+
+        <div class="form-group">
+          <label>Department</label>
+          <input type="text" id="department" required>
+        </div>
+
+        <div class="form-group">
+          <label>Course / Branch</label>
+          <input type="text" id="branch" required>
+        </div>
+
+        <div class="form-group">
+          <label>Section</label>
+          <input type="text" id="section" required>
+        </div>
+
+        <div class="form-group">
+          <label>Sub-Section</label>
+          <input type="text" id="subSection" placeholder="(Optional)">
+        </div>
+
+        <div class="form-group">
+          <label>Current Year</label>
+          <select id="year" required>
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+          <label>Address</label>
+          <textarea id="address" rows="2" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Add Student</button>
+      </form>
+    </section>
+
+    <!-- Table -->
+    <section class="table-section">
+      <h2>Student Directory</h2>
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>Registration No.</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Course / Branch</th>
+            <th>Year</th>
+            <th>Section</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Details Modal -->
+  <div id="studentModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close-btn">&times;</span>
+      <h2>Student Details</h2>
+      <p><strong>Name:</strong> <span id="modalName"></span></p>
+      <p><strong>Registration No:</strong> <span id="modalReg"></span></p>
+      <p><strong>Date of Birth:</strong> <span id="modalDob"></span></p>
+      <p><strong>Department:</strong> <span id="modalDept"></span></p>
+      <p><strong>Course / Branch:</strong> <span id="modalBranch"></span></p>
+      <p><strong>Section:</strong> <span id="modalSection"></span></p>
+      <p><strong>Sub-Section:</strong> <span id="modalSubSection"></span></p>
+      <p><strong>Current Year:</strong> <span id="modalYear"></span></p>
+      <p><strong>Email:</strong> <span id="modalEmail"></span></p>
+      <p><strong>Address:</strong> <span id="modalAddress"></span></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 College Project | Student Information System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
